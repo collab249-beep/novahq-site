@@ -10,6 +10,8 @@ analytics, no outside resources.
 - Check: from the NEXORA repository, run `node scripts/check-website.ts <path to this folder>`.
 - The enquiry form is off until `app.novahq.uk` is live and accepting enquiries. Then set
   `"enquiryForm": true` in `tools/site.json` and rebuild. Until then the contact page offers email.
+- `"appLive"` stays `false` until `app.novahq.uk` is deployed and passing its smoke checks. While it is false, no page
+  links to the sign-in address. Set it to `true` and rebuild once the app is live.
 
 Deployment, DNS and the go-live checklist are documented in the NEXORA repository, under
 `docs/website/`. Nothing here is published until the owner merges into `main`.

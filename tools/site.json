@@ -1,6 +1,7 @@
 {
   "origin": "https://novahq.uk",
   "appOrigin": "https://app.novahq.uk",
+  "appLive": false,
   "enquiryAction": "https://app.novahq.uk/enquiry",
   "email": "hello@novahq.uk",
   "supportEmail": "support@novahq.uk",
