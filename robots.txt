@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thanks/
+Disallow: /content/
+Disallow: /tools/
+
+Sitemap: https://novahq.uk/sitemap.xml

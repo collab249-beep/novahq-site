@@ -1,0 +1,104 @@
+<!--
+path: /contact/
+title: Contact and book a demo | NEXORA
+description: Request a demonstration of NEXORA, apply for the pilot programme or ask a question.
+-->
+      <section class="page-head">
+        <div class="wrap">
+          <h1>Book a demo or join the pilot</h1>
+          <p class="subhead">Tell us a little about your business and we will reply personally, usually within two working days.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="c-form">
+        <div class="wrap form-layout">
+<!--if:enquiryForm-->
+          <form class="enquiry" method="post" action="{{enquiryAction}}" accept-charset="utf-8">
+            <h2 id="c-form">Your enquiry</h2>
+            <p class="muted">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+            <fieldset>
+              <legend>What would you like? <span aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="interest" value="demo" required checked> A demonstration</label>
+              <label class="choice"><input type="radio" name="interest" value="pilot"> To join the pilot programme</label>
+              <label class="choice"><input type="radio" name="interest" value="question"> To ask a question</label>
+            </fieldset>
+
+            <div class="field">
+              <label for="business_name">Business name <span aria-hidden="true">*</span></label>
+              <input id="business_name" name="business_name" type="text" required maxlength="200" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="contact_name">Your name <span aria-hidden="true">*</span></label>
+              <input id="contact_name" name="contact_name" type="text" required maxlength="120" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">Email address <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel" aria-describedby="phone-hint">
+              <p class="hint" id="phone-hint">Only needed if you would like a call.</p>
+            </div>
+            <fieldset>
+              <legend>How should we contact you? <span aria-hidden="true">*</span></legend>
+              <label class="choice"><input type="radio" name="preferred_contact" value="email" required checked> By email</label>
+              <label class="choice"><input type="radio" name="preferred_contact" value="phone"> By phone</label>
+            </fieldset>
+            <div class="field">
+              <label for="business_type">Type of business</label>
+              <input id="business_type" name="business_type" type="text" maxlength="120" aria-describedby="type-hint">
+              <p class="hint" id="type-hint">For example: web design agency, IT support, marketing consultancy.</p>
+            </div>
+            <div class="field">
+              <label for="team_size">Team size</label>
+              <select id="team_size" name="team_size">
+                <option value="">Prefer not to say</option>
+                <option value="1">Just me</option>
+                <option value="2-5">2 to 5 people</option>
+                <option value="6-10">6 to 10 people</option>
+                <option value="11-50">11 to 50 people</option>
+                <option value="51+">More than 50</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Anything you would like us to know</label>
+              <textarea id="message" name="message" rows="5" maxlength="2000"></textarea>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="company_website">Leave this field empty</label>
+              <input id="company_website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field consent">
+              <label class="choice"><input type="checkbox" name="consent" value="yes" required> Please contact me about this enquiry. <span aria-hidden="true">*</span></label>
+              <label class="choice"><input type="checkbox" name="marketing" value="yes"> I would also like occasional updates about NEXORA by email. (Optional. You can stop them at any time.)</label>
+            </div>
+            <p class="muted small">We use your details only to reply to this enquiry, and keep them for up to 12 months. See our <a href="/privacy/">privacy policy</a> (version {{privacyVersion}}).</p>
+            <button class="btn" type="submit">Send enquiry</button>
+          </form>
+<!--endif-->
+<!--ifnot:enquiryForm-->
+          <div class="enquiry">
+            <h2 id="c-form">Your enquiry</h2>
+            <p>Email <a href="mailto:{{email}}?subject=Demo%20or%20pilot%20enquiry">{{email}}</a> with your business name, what you would like (a demonstration, the pilot or a question) and how you prefer to be contacted.</p>
+            <p class="muted small">We use your details only to reply to your enquiry, and keep them for up to 12 months. See our <a href="/privacy/">privacy policy</a>.</p>
+            <p><a class="btn" href="mailto:{{email}}?subject=Demo%20or%20pilot%20enquiry">Email us</a></p>
+          </div>
+<!--endif-->
+
+          <aside class="contact-aside" aria-labelledby="c-other">
+            <h2 id="c-other">Other ways to reach us</h2>
+            <p>General enquiries: <a href="mailto:{{email}}">{{email}}</a></p>
+            <p>Existing customers: <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>, or "Help and support" inside NEXORA.</p>
+            <h3>What happens next</h3>
+            <ol>
+              <li>We read your enquiry. A person, not an automated system, replies.</li>
+              <li>We arrange a short call or a demonstration on fictional data.</li>
+              <li>If NEXORA suits you, we agree the pilot terms in writing and set up your workspace.</li>
+            </ol>
+          </aside>
+        </div>
+      </section>
