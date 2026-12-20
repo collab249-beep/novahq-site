@@ -651,3 +651,391 @@ a:hover {
     color: #000;
   }
 }
+
+/* ------------------------------------------------------------------ Multi-page site (2026-12)
+   Additions for the platform site. No scripts anywhere: navigation, forms and disclosure work
+   with HTML and CSS only. */
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header: on small screens the menu is a scrollable row under the wordmark. */
+.header-inner {
+  flex-wrap: wrap;
+  padding-block: 0.5rem;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.signin {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.signin:hover {
+  color: var(--terracotta-dark);
+  text-decoration: underline;
+}
+
+.nav {
+  display: flex;
+  order: 3;
+  flex: 1 0 100%;
+  margin: 0;
+  gap: 1.1rem;
+  overflow-x: auto;
+  padding: 0.35rem 0 0.15rem;
+  scrollbar-width: thin;
+}
+
+.nav a {
+  white-space: nowrap;
+  padding: 0.25rem 0;
+}
+
+.nav a[aria-current="page"] {
+  color: var(--terracotta-dark);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+  background: var(--navy);
+  color: var(--on-dark);
+}
+
+button.btn {
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.page-head {
+  padding: clamp(2.25rem, 5vw, 4rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.page-head .subhead {
+  max-width: 44rem;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.narrow {
+  max-width: 46rem;
+}
+
+.section.alt {
+  background: var(--paper-deep);
+}
+
+.cards {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.35rem;
+  box-shadow: var(--shadow);
+}
+
+.card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.5em;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  display: grid;
+  gap: 0.7rem;
+  max-width: 48rem;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 1.9rem;
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.45em;
+  width: 0.95rem;
+  height: 0.55rem;
+  border-left: 3px solid var(--forest);
+  border-bottom: 3px solid var(--forest);
+  transform: rotate(-45deg);
+}
+
+ol.steps {
+  list-style: none;
+  padding: 0;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--forest);
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  vertical-align: middle;
+}
+
+.notice {
+  background: #fff8e8;
+  border: 1px solid #d9b86a;
+  border-left: 5px solid #b07d12;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  max-width: 46rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.9rem;
+}
+
+.prose-section .prose,
+.prose-section .narrow {
+  max-width: 46rem;
+}
+
+.prose h2 {
+  margin-top: 1.8em;
+  font-size: 1.3rem;
+}
+
+/* Enquiry form */
+
+.form-layout {
+  display: grid;
+  gap: 2rem;
+}
+
+.enquiry {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: var(--shadow);
+}
+
+.enquiry fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+
+.enquiry legend,
+.field > label {
+  display: block;
+  font-weight: 650;
+  margin-bottom: 0.35rem;
+}
+
+.field {
+  margin-bottom: 1.15rem;
+}
+
+.enquiry input[type="text"],
+.enquiry input[type="email"],
+.enquiry input[type="tel"],
+.enquiry select,
+.enquiry textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+  min-height: 2.75rem;
+}
+
+.enquiry input:focus-visible,
+.enquiry select:focus-visible,
+.enquiry textarea:focus-visible {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 1px;
+  border-color: var(--navy);
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin: 0.35rem 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.choice input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.25rem;
+  flex: 0 0 auto;
+  accent-color: var(--terracotta);
+}
+
+.hint {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* The honeypot: off-screen for people, still present for simple bots. */
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-aside h2 {
+  font-size: 1.25rem;
+}
+
+.contact-aside h3 {
+  font-size: 1.05rem;
+  margin-top: 1.5rem;
+}
+
+/* Footer */
+
+.footer-grid {
+  display: grid !important;
+  gap: 1rem 2rem;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.site-footer a {
+  color: var(--on-dark);
+}
+
+.site-footer a:hover {
+  color: #fff;
+}
+
+.site-footer p + p {
+  margin-top: 0.3rem;
+}
+
+@media (min-width: 800px) {
+  .nav {
+    order: 0;
+    flex: 0 1 auto;
+    margin-left: auto;
+    margin-right: 1rem;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .cards.two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards.three {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .form-layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1099px) {
+  .nav {
+    flex: 1 0 100%;
+    order: 3;
+    margin: 0;
+    overflow-x: auto;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .card,
+  .enquiry,
+  .notice {
+    border-color: var(--ink);
+  }
+}
+
+@media print {
+  .hp,
+  .enquiry button {
+    display: none;
+  }
+}
+
+/* Target size (WCAG 2.2, 2.5.8): at least 24 by 24 CSS pixels. */
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.choice input {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-top: 0.05rem;
+}
+
+.field > label.choice {
+  display: flex;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
